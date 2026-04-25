@@ -1,5 +1,5 @@
 # Reinforcement Learning Snake
-
+[![<!-- ISLAMWARE -->](https://islamware.cybertopia.xyz/badges/html-xml.svg)](https://islamware.cybertopia.xyz)
 ## Overview
 
 This project is an implementation of a Deep Q-Network (DQN) agent that learns to play the classic Snake game through reinforcement learning. The agent interacts with a custom game environment, improves its behavior over time, and learns optimal actions based on rewards and penalties.
